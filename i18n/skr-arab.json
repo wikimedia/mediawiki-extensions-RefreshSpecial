@@ -1,0 +1,29 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"refreshspecial": "خاص صفحے تازہ کرو",
+	"refreshspecial-desc": "خاص صفحیاں دی [[Special:RefreshSpecial|دستی تازگی]] ݙیندا ہے",
+	"refreshspecial-title": "خاص صفحے تازہ کرو",
+	"refreshspecial-help": "ایہ خاص صفحہ خاص صفحے دستی طور تے تازہ کرݨ دے ذریعے ݙیندا ہے۔ جݙاں تساں تازہ کرݨ آلے سارے صفحے چݨ گھنو، تاں چݨے خاص صفحے تازہ کرݨ کیتے ہیٹھ \"{{int:refreshspecial-button}}\" بٹن دباوو۔\n'''انتباہ:''' وݙیاں وکیاں تے تازگی کوں کجھ ویلا لڳ سڳدے۔",
+	"refreshspecial-button": "چݨے تازہ کرو",
+	"refreshspecial-fail": "مہربانی کر تے تازہ کرݨ کیتے گھٹ توں گھٹ ہک خاص صفحہ نشان کرو۔",
+	"refreshspecial-refreshing": "خاص صفحے تازہ تھیندے پئے ہن",
+	"refreshspecial-skipped": "سستا، چھوڑ ݙتا",
+	"refreshspecial-choice": "خاص صفحے تازہ تھیندے پئے ہن",
+	"refreshspecial-js-disabled": "(<i>تساں سارے صفحے نئیں چݨ سڳدے جݙاں JavaScript غیر فعال ہووے</i>)",
+	"refreshspecial-select-all-pages": "سارے صفحے چݨو",
+	"refreshspecial-link-back": "خاص صفحے تے واپس ونڄو",
+	"refreshspecial-none-selected": "تساں کوئی خاص صفحہ کائنی چݨیا۔ ڈیفالٹ چݨ تے واپس آندے پئے ہیں۔",
+	"refreshspecial-db-error": "ناکام: ڈیٹا بیس غلطی",
+	"refreshspecial-no-page": "ایہو جہا خاص صفحہ کائنی",
+	"refreshspecial-replica-lagged": "نقل پچھے رہ ڳئی، انتظار کریندے پئے ہیں...",
+	"refreshspecial-reconnected": "ولا جڑ ڳیا۔",
+	"refreshspecial-reconnecting": "کنکشن ناکام رہیا، 10 سیکنڈ وچ ولا جڑدے پئے ہیں...",
+	"refreshspecial-page-result": "$1 {{PLURAL:$1|سطر|سطران}} ملیاں وچ",
+	"refreshspecial-total-display": "$1 {{PLURAL:$1|صفحہ|صفحے}} تازہ کیتے، کل $2 {{PLURAL:$2|سطر|سطران}}، ویلا $3 (سکرپٹ چلݨ دا مکمل ویلا $4 ہے)",
+	"action-refreshspecial": "خاص صفحے تازہ کرو",
+	"right-refreshspecial": "خاص صفحے تازہ کرو"
+}
